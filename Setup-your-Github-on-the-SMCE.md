@@ -1,4 +1,15 @@
-Additional documentation:  https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration
+### Make sure you have setup an access token for general use or for use on the SMCE
+
+Additional documentation:
+https://cli.github.com/manual/gh_auth_login
+
+
+
+### Setup your git global variables
+
+Additional documentation:  
+https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration
+
 
 1. Setup your global environment variables
 
