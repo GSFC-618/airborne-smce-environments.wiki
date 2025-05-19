@@ -10,6 +10,15 @@ Basic kernel management on the SMCE via the SHIFT SMCE [documentation](https://s
 
 **Example 1:** Setting up a basic geospatial environment
 
+Working directory: `${HOME}/Github/airborne-smce-environments/python/pygeo`
+
+`conda env create --file pygeo.yml`
+
+This will create a new conda environment called `pygeo`
+
+To make this new kernel available in your jupyter-hub environment, you can run:
+
+`python -m ipykernel install --user --name=pygeo`
 
 <br>
 
