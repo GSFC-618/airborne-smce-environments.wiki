@@ -9,3 +9,10 @@ NOTE: This documentation is a work-in-progress and will be regularly updated. Us
 <br>
 
 [Clikc here](https://github.com/GSFC-618/airborne-smce-environments/wiki/Python-environments) to learn how to setup **python/conda** environments on the SMCE
+
+<br> 
+
+Other useful sources of SMCE documentation:
+
+[SHIFT SMCE](https://shift-smce-user-guide.readthedocs.io/en/latest/) documentation
+
