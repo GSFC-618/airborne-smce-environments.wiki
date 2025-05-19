@@ -1,3 +1,4 @@
+### Access Tokens
 **Make sure you have setup an access token for general use or for use on the SMCE**
 
 Additional documentation:
@@ -36,7 +37,8 @@ gh auth login --with-token < .github_tokens/airborne_smce_general.txt
 <br>
 
 
-### Setup your git global variables
+### Global Git Variables
+**Setup your git global variables**
 
 Additional documentation:  
 https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration
