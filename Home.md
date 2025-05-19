@@ -12,7 +12,7 @@ NOTE: This documentation is a work-in-progress and will be regularly updated. Us
 
 <br> 
 
-Other useful sources of SMCE documentation:
+### Other useful sources of SMCE documentation:
 
 [SHIFT SMCE](https://shift-smce-user-guide.readthedocs.io/en/latest/) documentation
 
