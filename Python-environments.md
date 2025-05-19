@@ -18,6 +18,10 @@ This will create a new conda environment called `pygeo`
 
 To make this new kernel available in your jupyter-hub environment, you can run:
 
+`conda activate <your-env-name>`, for example `conda activate pygeo`
+
+`pip install ipykernel`
+
 `python -m ipykernel install --user --name=pygeo`
 
 <br>
