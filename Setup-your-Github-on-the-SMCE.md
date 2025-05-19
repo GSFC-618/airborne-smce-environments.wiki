@@ -1,4 +1,4 @@
-### Make sure you have setup an access token for general use or for use on the SMCE
+**Make sure you have setup an access token for general use or for use on the SMCE**
 
 Additional documentation:
 https://cli.github.com/manual/gh_auth_login
