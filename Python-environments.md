@@ -24,6 +24,10 @@ To make this new kernel available in your jupyter-hub environment, you can run:
 
 `python -m ipykernel install --user --name=pygeo`
 
+You will now see the new kernel as an option in the launcher, for example:
+
+![Screenshot 2025-05-19 at 3 12 46 PM](https://github.com/user-attachments/assets/f867641a-cd59-4731-8723-8c1999687870)
+
 <br>
 
 **Example 2:** Setting up the HYR-SENSE environment
