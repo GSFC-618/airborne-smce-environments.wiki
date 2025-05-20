@@ -41,6 +41,12 @@ You can also remove that environment by running, e.g.
 
 and then clean up your Jupyter kernels
 
+**List existing kernels**
+jupyter kernelspec list
+
+**Remove a Kernel**
+jupyter kernelspec uninstall pygeo
+
 <br>
 
 **Example 2:** Setting up the HYR-SENSE environment
