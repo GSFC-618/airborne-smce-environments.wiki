@@ -56,6 +56,10 @@ From your ${HOME}, you can start by running the conda create command, e.g.
 
 `conda env create --file Github/airborne-smce-environments/python/hyrsense/hyrsense.yml`
 
+or 
+
+`mamba env create --file Github/airborne-smce-environments/python/hyrsense/hyrsense.yml`
+
 This will create a new conda environment called `hyr-sense`
 
 To make this new kernel available in your jupyter-hub environment, you can run:
