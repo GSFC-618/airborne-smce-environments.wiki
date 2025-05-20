@@ -35,6 +35,12 @@ You will now see the new kernel as an option in the launcher, for example:
 
 ![Screenshot 2025-05-19 at 3 12 46 PM](https://github.com/user-attachments/assets/f867641a-cd59-4731-8723-8c1999687870)
 
+You can also remove that environment by running, e.g. 
+
+`mamba remove -n pygeo --all`
+
+and then clean up your Jupyter kernels
+
 <br>
 
 **Example 2:** Setting up the HYR-SENSE environment
