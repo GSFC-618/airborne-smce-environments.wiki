@@ -48,6 +48,7 @@ jupyter kernelspec list
 jupyter kernelspec uninstall pygeo
 
 <br>
+<br>
 
 **Example 2:** Setting up the HYR-SENSE environment
 
