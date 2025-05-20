@@ -17,6 +17,10 @@ Working directory: `${HOME}/Github/airborne-smce-environments/python/pygeo`
 
 `conda env create --file pygeo.yml`
 
+or better using mamba, e.g.
+
+`mamba create -f pygeo.yml`
+
 This will create a new conda environment called `pygeo`
 
 To make this new kernel available in your jupyter-hub environment, you can run:
