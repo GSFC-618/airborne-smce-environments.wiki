@@ -19,7 +19,7 @@ Working directory: `${HOME}/Github/airborne-smce-environments/python/pygeo`
 
 or better using mamba, e.g.
 
-`mamba create -f pygeo.yml`
+`mamba env create --file pygeo.yml`
 
 This will create a new conda environment called `pygeo`
 
