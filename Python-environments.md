@@ -6,6 +6,9 @@ Basic kernel management on the SMCE via the SHIFT SMCE [documentation](https://s
 
 **NOTE: **The default location for new conda environments in the Airborne SMCE is: **${HOME}/user_envs**
 
+*** NOTE!!  need to replace with instructions using mamba not conda install.  works faster and better, that was an error
+
+
 <br>
 
 **Example 1:** Setting up a basic geospatial environment
