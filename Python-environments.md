@@ -31,3 +31,19 @@ You will now see the new kernel as an option in the launcher, for example:
 <br>
 
 **Example 2:** Setting up the HYR-SENSE environment
+
+From your ${HOME}, you can start by running the conda create command, e.g. 
+
+`conda env create --file Github/airborne-smce-environments/python/hyrsense/hyrsense.yml`
+
+This will create a new conda environment called `hyr-sense`
+
+To make this new kernel available in your jupyter-hub environment, you can run:
+
+`conda activate <your-env-name>`, for example `conda activate hyr-sense`
+
+`pip install ipykernel`
+
+`python -m ipykernel install --user --name=hyr-sense`
+
+You will now see the new kernel as an option in the launcher, for example:
