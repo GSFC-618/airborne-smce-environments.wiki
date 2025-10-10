@@ -72,6 +72,8 @@ To make this new kernel available in your jupyter-hub environment, you can run:
 
 You will now see the new kernel as an option in the launcher, for example:
 
+<br>
+<br>
 
 **Example 3:** Setting up the HYR-SENSE environment with pixi
 
