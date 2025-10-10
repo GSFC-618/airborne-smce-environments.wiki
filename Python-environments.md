@@ -71,3 +71,16 @@ To make this new kernel available in your jupyter-hub environment, you can run:
 `python -m ipykernel install --user --name=hyr-sense`
 
 You will now see the new kernel as an option in the launcher, for example:
+
+
+**Example 3:** Setting up the HYR-SENSE environment with pixi
+
+Create a new location to store the pixi environment, e.g. 
+
+Copy the pixi.toml file to this new directory, e.g. 
+
+run `pixi shell` to build the environment
+
+run `pip install ipykernel`
+
+run `python -m ipykernel install --user --name pixi_hyrsense --display-name "Python (Pixi: hyr-sense)"`
